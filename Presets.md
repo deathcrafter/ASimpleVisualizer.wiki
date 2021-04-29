@@ -6,7 +6,7 @@
 - Open the file and edit the first few lines as following:
 - > PresetName=\<presetname\>
 - > AuthorName=\<authorname\>
-- > PresetImage=#@#CustomImages\<presetname>
+- > PresetImage=#@#CustomImages\\<presetname\>
 - Now take a screenshot of your visualizer(Win + prtscr) and rename it to <presetname>.png(Only .png format supported). You can choose not to put in an image, but it's preferrable.
 - Now make a zip file of the variable file and image file.
 - You can select both files and RightClick> Send to> Compressed (zipped) Folder, to make a zip file or use your preferred software.

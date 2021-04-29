@@ -1,7 +1,7 @@
 # Presets HowTo
 ## How to apply
 - Download the preset zip from here and drop it on the preset page in Settings. Apply. Yay!
-[[https://github.com/deathcrafter/Wiki/blob/master/Images/Preset.png|alt-presetpage]]
+[[https://github.com/deathcrafter/ASimpleVisualizer/blob/master/WikiImages/Presets.png|alt-presetpage]]
 ## How to make a preset
 - After making necessary changes to the visualizer go to Documents\Rainmeter\Skins\ASimpleVisualizer\@Resources\Variables and copy the file Original.inc to another location. Rename the file to what you want your preset to be called.
 - Open the file and edit the first few lines as following:

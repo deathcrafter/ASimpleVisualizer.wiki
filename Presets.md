@@ -11,3 +11,7 @@
 - Now make a zip file of the variable file and image file.
 - You can select both files and RightClick> Send to> Compressed (zipped) Folder, to make a zip file or use your preferred software.
 - If you are using an Image Underlay, be kind and include that in the zip file.
+- **After completion, send that zip file to me through Discord, Telegram or mail, whichever way you prefer. Links are below**:
+- Discord: @death.crafter#6441
+- Telegram: [death_crafter](https://t.me/death_crafter)
+- Mail: death.crafter02@gmail.com
